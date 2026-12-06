@@ -1,6 +1,16 @@
 {
   "latest_version": "1.1.2",
   "build_number": 4,
+  "min_supported_version": "1.1.2",
+  "min_supported_build": 4,
   "download_url": "https://www.google.com",
-  "force_update": false
+  "force_update": false,
+  "blocked_versions": [],
+  "versions": [
+    {
+      "version": "1.1.2",
+      "build_number": 4,
+      "force_update": false
+    }
+  ]
 }
