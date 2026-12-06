@@ -1,0 +1,21 @@
+{
+  "last_updated": "December 2026",
+  "sections": [
+    {
+      "heading": "1. Accessibility Service Usage",
+      "body": "SwiftPing uses Android's Accessibility Service strictly to read incoming ride offer cards on your screen and tap Accept only when they match the fare and distance rules you configure."
+    },
+    {
+      "heading": "2. Scoped Window Reading",
+      "body": "Window reading is strictly scoped to supported driver apps. Content from messaging, banking, gallery, or personal apps is automatically ignored and discarded before processing."
+    },
+    {
+      "heading": "3. Data We Never Collect",
+      "body": "SwiftPing never reads or stores OTPs, verification codes, UPI IDs, bank or card numbers, customer contact details, or your GPS location."
+    },
+    {
+      "heading": "4. Local Preferences & Security",
+      "body": "Your fare filters, distance limits, and app preferences stay on your device and are never sold or shared with third parties or ride-hailing platforms."
+    }
+  ]
+}

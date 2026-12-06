@@ -1,0 +1,21 @@
+{
+  "last_updated": "December 2026",
+  "sections": [
+    {
+      "heading": "1. Independent Utility Software",
+      "body": "SwiftPing is an independent rule-based ride acceptance assistant provided on an \"as is\" and \"as available\" basis. It is not affiliated with, endorsed by, or sponsored by any ride-hailing or delivery platform."
+    },
+    {
+      "heading": "2. Account & Phone Number Linking",
+      "body": "Your SwiftPing account is linked to a single verified mobile number. Once linked, the number cannot be changed directly inside the app. Contact support.swiftping@gmail.com for assistance."
+    },
+    {
+      "heading": "3. Prepaid Subscriptions",
+      "body": "Passes (Swift, Swift Plus, Swift Max) are prepaid with no auto-renewals and remain active until the displayed expiry date. Active plans cannot be switched mid-cycle."
+    },
+    {
+      "heading": "4. Driver Responsibility & Platform Rules",
+      "body": "You operate on third-party driver platforms under their respective terms and remain solely responsible for safe driving and compliance. Platform account actions fall outside SwiftPing's control."
+    }
+  ]
+}
